@@ -1,0 +1,17 @@
+{
+  "name": "Primordia",
+  "short_name": "Primordia",
+  "description": "A neuro-evolutionary artificial ecosystem: grazers, predators and decomposers evolving brains in real time.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03060a",
+  "theme_color": "#03060a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
